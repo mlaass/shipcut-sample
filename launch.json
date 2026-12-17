@@ -1,0 +1,32 @@
+{
+  "product": "plainlisted",
+  "wordmark": ["plain", "listed"],
+  "accent": "#9a3412",
+  "background": "#fafaf7",
+  "ink": "#1c1c1c",
+  "hook": {
+    "line1": "Directory submissions",
+    "line2": "with a report you can check"
+  },
+  "screen": {
+    "image": "plainlisted-home.png",
+    "width": 1440,
+    "height": 900,
+    "zoomTo": {"x": 380, "y": 400, "w": 680, "h": 330},
+    "cursorTo": {"x": 680, "y": 482},
+    "caption": "Every listing re-checked at day 30 and day 60"
+  },
+  "features": [
+    "A fit list first, before you pay",
+    "Only directories whose rules allow it",
+    "$1 back for each one that isn't live"
+  ],
+  "pricing": {
+    "plans": [
+      {"name": "Up to 40 directories", "price": "$49"},
+      {"name": "Up to 100 directories", "price": "$99"}
+    ],
+    "note": "one-time"
+  },
+  "cta": {"line": "Get your fit list, free", "url": "plainlisted.netlify.app"}
+}

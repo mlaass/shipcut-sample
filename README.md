@@ -1,0 +1,45 @@
+# Shipcut free sample: a launch video from one JSON file
+
+![The sample's 16:9 render for Plainlisted](docs/readme.gif)
+
+This GIF was rendered by this repo from `launch.json` (the README GIF is one of the six outputs). Page with all outputs: https://shipcut.netlify.app
+
+Five scenes (hook, UI zoom with cursor, feature list, pricing cards, call to action), written in Remotion
+(React + TypeScript). Edit `launch.json`, run one command, and you get:
+
+| File | Size | Use it for |
+|---|---|---|
+| `out/launch-16x9.mp4` | 1920x1080, 17 s | X, YouTube (Product Hunt takes video as a YouTube link) |
+| `out/launch-9x16.mp4` | 1080x1920 | Reels, Shorts, TikTok |
+| `out/launch-1x1.mp4` | 1080x1080 | LinkedIn, square posts |
+| `out/readme.gif` | 960x540 | your GitHub README |
+| `out/ph-gallery-1270x760.png` | 1270x760 | Product Hunt gallery image |
+| `out/og-1200x630.png` | 1200x630 | link previews (Open Graph) |
+
+The example renders our own product, Plainlisted, from a real screenshot of its live page.
+
+## Use it
+```
+git clone https://github.com/mlaass/shipcut-sample && cd shipcut-sample
+npm install
+node shot.mjs https://your-site.com public/home.png 1440 900   # screenshot your page (uses Remotion's headless Chrome)
+# edit launch.json: wordmark, accent colour, hook, the screenshot region to zoom into, features, prices, URL
+npm run studio      # preview in the browser
+npm run render      # writes all six files to out/
+```
+With Claude Code: open the folder and say "fill launch.json for https://your-site.com" (see `CLAUDE.md`).
+
+## Requirements
+Node 18+. Remotion downloads its own headless Chrome into `node_modules` on first render.
+
+## Licences
+- This sample: MIT (see `LICENSE`). System fonts only, no music, no stock footage.
+- Remotion itself has its own licence: free for individuals and companies of up to 3 people; larger companies need a
+  Remotion Company Licence (https://www.remotion.dev/license). Check it before you render for a bigger company.
+
+## The full kit
+The full Shipcut kit (early access) adds 9 scenes (problem, before/after, changelog reel, social-proof slot, captions),
+three style themes, a Product Hunt / X / LinkedIn spec sheet, a Claude Code prompt pack and three worked example projects:
+https://shipcut.netlify.app
+
+Made by Shipcut, a brand of Top Focus LLC.
