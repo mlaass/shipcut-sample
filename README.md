@@ -2,7 +2,7 @@
 
 ![The sample's 16:9 render for Plainlisted](docs/readme.gif)
 
-This GIF was rendered by this repo from `launch.json` (the README GIF is one of the six outputs). Page with all outputs: https://shipcut.netlify.app
+This GIF was rendered by this repo from `launch.json` (the README GIF is one of the six outputs). Page with all outputs: [shipcut.netlify.app](https://shipcut.netlify.app/?utm_source=github-own&utm_medium=content&utm_campaign=024-shipcut-launch-video-kit)
 
 Five scenes (hook, UI zoom with cursor, feature list, pricing cards, call to action), written in Remotion
 (React + TypeScript). Edit `launch.json`, run one command, and you get:
@@ -40,6 +40,6 @@ Node 18+. Remotion downloads its own headless Chrome into `node_modules` on firs
 ## The full kit
 The full Shipcut kit (early access) adds 9 scenes (problem, before/after, changelog reel, social-proof slot, captions),
 three style themes, a Product Hunt / X / LinkedIn spec sheet, a Claude Code prompt pack and three worked example projects:
-https://shipcut.netlify.app
+[shipcut.netlify.app](https://shipcut.netlify.app/?utm_source=github-own&utm_medium=content&utm_campaign=024-shipcut-launch-video-kit)
 
 Made by Shipcut, a brand of Top Focus LLC.
