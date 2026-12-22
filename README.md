@@ -27,7 +27,9 @@ node shot.mjs https://your-site.com public/home.png 1440 900   # screenshot your
 npm run studio      # preview in the browser
 npm run render      # writes all six files to out/
 ```
-With Claude Code: open the folder and say "fill launch.json for https://your-site.com" (see `CLAUDE.md`).
+With Claude Code: open the folder and say "make a launch video for https://your-site.com". The repo is also a
+Claude Code skill (`SKILL.md`, name `launch-video`): install it with `npx skills add mlaass/shipcut-sample` or copy
+`SKILL.md` into `~/.claude/skills/launch-video/`, and it clones this sample when it needs it.
 
 ## Requirements
 Node 18+. Remotion downloads its own headless Chrome into `node_modules` on first render.
