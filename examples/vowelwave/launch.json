@@ -1,0 +1,32 @@
+{
+  "product": "vowelwave",
+  "wordmark": ["Vowel", "wave"],
+  "accent": "#b0306a",
+  "background": "#ffffff",
+  "ink": "#1d1d1f",
+  "hook": {
+    "line1": "Talking bass wavetables",
+    "line2": "for Vital, Serum and Surge"
+  },
+  "screen": {
+    "image": "vowelwave-home.png",
+    "width": 1440,
+    "height": 900,
+    "zoomTo": {"x": 360, "y": 420, "w": 720, "h": 360},
+    "cursorTo": {"x": 397, "y": 648},
+    "caption": "Every table says a word: yoi, wow, ah-oh-oo"
+  },
+  "features": [
+    "Hear each table before you download",
+    "Spectrum picture of every table",
+    "Works in Vital, Serum, Surge XT, Bitwig"
+  ],
+  "pricing": {
+    "plans": [
+      {"name": "8 sample tables", "price": "$0"},
+      {"name": "All 48 + presets, pre-order", "price": "$12"}
+    ],
+    "note": ""
+  },
+  "cta": {"line": "Get the 8 free tables", "url": "vowelwave.netlify.app"}
+}

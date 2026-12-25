@@ -31,6 +31,15 @@ With Claude Code: open the folder and say "make a launch video for https://your-
 Claude Code skill (`SKILL.md`, name `launch-video`): install it with `npx skills add mlaass/shipcut-sample` or copy
 `SKILL.md` into `~/.claude/skills/launch-video/`, and it clones this sample when it needs it.
 
+## Second example: same scenes, different product
+`examples/vowelwave/` is the launch.json for a wavetable pack, filled from its live page. Only the JSON and the
+screenshot differ from the root example; the scene code is untouched.
+
+![Vowelwave Product Hunt gallery image rendered from examples/vowelwave/launch.json](docs/vowelwave-ph-gallery.png)
+
+To render it: copy `examples/vowelwave/launch.json` over the root `launch.json`, copy `vowelwave-home.png` into
+`public/`, then `npm run render`. The rendered video plays on https://shipcut.netlify.app.
+
 ## Requirements
 Node 18+. Remotion downloads its own headless Chrome into `node_modules` on first render.
 
